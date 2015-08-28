@@ -2,7 +2,7 @@
 
 Project AGI is a research programme for Artificial General Intelligence.
 
-See our [blog, http://blog.agi.io](http://blog.agi.io).
+See our blog, [http://blog.agi.io](http://blog.agi.io).
 
 # Experimental Framework
 
@@ -12,6 +12,6 @@ We call it the "[[Experimental Framework]]"
 
 # Algorithms
 
-We have developed several algorithms, but our latest thinking can be found on the [blog, http://blog.agi.io](http://blog.agi.io). 
+We have developed several algorithms, but our latest thinking can be found on the blog, [ http://blog.agi.io](http://blog.agi.io). 
 
 Documentation about software implementations can be found on the "[[Algorithms]]" page.
