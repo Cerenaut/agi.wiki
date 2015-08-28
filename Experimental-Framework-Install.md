@@ -14,4 +14,13 @@ If you wish to take advantage of this convenience, you should also install Intel
 
 # Download Links
 
-IntelliJ IDEA [[https://www.jetbrains.com/idea/|https://www.jetbrains.com/idea/]]
+* Java (Development Kit) (JDK) 
+* Maven 
+* PostgreSQL database [[http://www.postgresql.org/download]]
+* PostgREST database RESTful HTTP API [[https://github.com/begriffs/postgrest/releases/latest]]
+
+## Developer tools
+
+* PGAdmin database admin tool [[http://www.pgadmin.org/download]]
+* IntelliJ IDEA Java dev environment [[https://www.jetbrains.com/idea]]
+
