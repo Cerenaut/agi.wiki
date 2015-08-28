@@ -41,8 +41,34 @@ If you wish to take advantage of this convenience, you should also install Intel
 
 # Installation instructions
 
+We will describe installing and running the system on a single host. However, all processes can be distributed onto any host. We will describe how to configure process discovery later.
+
 1. Download and install all the dependencies above.
 
 2. Checkout the agi repository to a folder, which we will name AGI_DIR
 
-3. x
+3. Open a command prompt and navigate to AGI_DIR/sql
+
+4. Execute the command:
+
+`sudo -u postgres psql -f agidb.sql`
+
+# Execution instructions
+
+Once the install has been completed, the following must be run to start the framework. These services must be run after every boot.
+
+1. We assume that during the install, the database has been configured to run on boot (e.g. as a daemon service).
+
+2. Open a command prompt and navigate to the directory in which you installed PostgREST. 
+
+3. Execute the command:
+
+`./postgrest-0.2.10.0 --db-host localhost  --db-port 5432 --db-name agidb  --db-user agiu --db-pass password --db-pool 200  --anonymous agiu --port 3000 --v1schema public`
+
+This will create the database HTTP API service. Note you can modify the database password as required. Also, PostgREST does not have to run on the same host as the database; it can run on any host.
+
+4. Next, we must run a coordinator process. Open a command prompt and navigate to the directory AGI_DIR/bin
+
+5. Execute the command:
+
+`TODO`
