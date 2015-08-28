@@ -16,6 +16,8 @@ You need to install the following items:
 - PostgreSQL database
 - PostgREST HTTP API
 
+To administer the database manually (not essential, but useful for examining the state of the system), we recommend the PGAdmin utility.
+
 We provide project files to help you build and browse code using IntelliJ IDEA.
 If you wish to take advantage of this convenience, you should also install IntelliJ.
 
