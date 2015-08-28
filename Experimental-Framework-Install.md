@@ -23,6 +23,8 @@ If you wish to take advantage of this convenience, you should also install Intel
 
 # Download Links
 
+## Essential Dependencies
+
 * Java (Development Kit) (JDK)   [[https://java.com/en/download/]]
 
 * Maven build dependency system for Java [[http://maven.apache.org/install.html]]
@@ -31,7 +33,7 @@ If you wish to take advantage of this convenience, you should also install Intel
 
 * PostgREST database RESTful HTTP API [[https://github.com/begriffs/postgrest/releases/latest]]
 
-## Developer tools
+## Developer tools (nice to have)
 
 * PGAdmin database admin tool [[http://www.pgadmin.org/download]]
 
