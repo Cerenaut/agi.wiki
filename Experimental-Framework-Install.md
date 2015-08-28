@@ -1,4 +1,4 @@
-# Artficial General Intelligence Experimental Framework (AGIEF)
+These instructions will help you to setup the Artficial General Intelligence Experimental Framework (AGIEF).
 
 # Supported Operating Systems
 
