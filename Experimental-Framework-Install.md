@@ -4,7 +4,7 @@
 
 You need to install the following items:
 
-- Java Development Kit (JDK) 
+- Java Development Kit (JDK)
 - Maven (package management for Java)
 - PostgreSQL database
 - PostgREST HTTP API
@@ -14,13 +14,16 @@ If you wish to take advantage of this convenience, you should also install Intel
 
 # Download Links
 
-* Java (Development Kit) (JDK) 
-* Maven 
+* Java (Development Kit) (JDK)   [[https://java.com/en/download/]]
+
+* Maven build dependency system for Java [[http://maven.apache.org/install.html]]
+
 * PostgreSQL database [[http://www.postgresql.org/download]]
+
 * PostgREST database RESTful HTTP API [[https://github.com/begriffs/postgrest/releases/latest]]
 
 ## Developer tools
 
 * PGAdmin database admin tool [[http://www.pgadmin.org/download]]
-* IntelliJ IDEA Java dev environment [[https://www.jetbrains.com/idea]]
 
+* IntelliJ IDEA Java dev environment [[https://www.jetbrains.com/idea]]
