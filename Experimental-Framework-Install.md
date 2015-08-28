@@ -1,5 +1,12 @@
 # Artficial General Intelligence Experimental Framework (AGIEF)
 
+# Supported Operating Systems
+
+- Linux 
+- Apple OSX
+
+We aim to support Microsoft Windows in future. However, it requires a custom build of the database HTTP API.
+
 ## Installation Instructions
 
 You need to install the following items:
@@ -27,3 +34,11 @@ If you wish to take advantage of this convenience, you should also install Intel
 * PGAdmin database admin tool [[http://www.pgadmin.org/download]]
 
 * IntelliJ IDEA Java dev environment [[https://www.jetbrains.com/idea]]
+
+# Installation instructions
+
+1. Download and install all the dependencies above.
+
+2. Checkout the agi repository to a folder, which we will name AGI_DIR
+
+3. x
