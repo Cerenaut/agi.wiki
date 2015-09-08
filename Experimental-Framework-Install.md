@@ -11,7 +11,7 @@ We aim to support Microsoft Windows in future. However, it requires a custom bui
 
 You need to install the following items:
 
-- Java Development Kit (JDK)
+- Java Development Kit (JDK) version 1.8 or later
 - Maven (package management for Java)
 - PostgreSQL database
 - PostgREST HTTP API
@@ -25,7 +25,7 @@ If you wish to take advantage of this convenience, you should also install Intel
 
 ## Essential Dependencies
 
-* Java (Development Kit) (JDK)   [[https://java.com/en/download/]]
+* Java (Development Kit) (JDK)   [[http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html]]
 
 * Maven build dependency system for Java [[http://maven.apache.org/install.html]]
 
@@ -66,6 +66,18 @@ Once the install has been completed, the following must be run to start the fram
 `./postgrest-0.2.10.0 --db-host localhost  --db-port 5432 --db-name agidb  --db-user agiu --db-pass password --db-pool 200  --anonymous agiu --port 3000 --v1schema public`
 
 This will create the database HTTP API service. Note you can modify the database password as required. Also, PostgREST does not have to run on the same host as the database; it can run on any host.
+
+4. Set your JAVA_HOME environment variable to the location of the unpacked JDK directory.
+
+For example, in bash, do:
+
+`export JAVA_HOME=/home/dave/java/jdk1.8.0_60`
+
+5. Build the core library:
+
+TODO fix this up.
+
+`/home/dave/maven/apache-maven-3.3.3/bin/mvn install` 
 
 4. Next, we must run a coordinator process. Open a command prompt and navigate to the directory AGI_DIR/bin
 
