@@ -3,7 +3,7 @@ These instructions will help you to setup the Artficial General Intelligence Exp
 # Supported Operating Systems
 
 - Linux 
-- Apple OSX
+- Mac OS X
 
 We aim to support Microsoft Windows in future. However, it requires a custom build of the database HTTP API.
 
