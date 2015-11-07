@@ -10,6 +10,8 @@ We are developing a software framework for convenient analysis of AGI programs a
 
 We call it the "[[Experimental Framework]]"
 
+[[gideon]]
+
 # Algorithms
 
 We have developed several algorithms, but our latest thinking can be found on the blog, [ http://blog.agi.io](http://blog.agi.io). 
