@@ -10,7 +10,6 @@ We are developing a software framework for convenient analysis of AGI programs a
 
 We call it the "[[Experimental Framework]]"
 
-[[gideon]]
 
 # Algorithms
 
