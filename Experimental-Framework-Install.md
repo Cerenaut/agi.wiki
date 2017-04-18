@@ -1,3 +1,8 @@
+April 2017 - This is superseded by the README. TO BE updated.
+
+
+
+
 These instructions will help you to setup the Artficial General Intelligence Experimental Framework (AGIEF).
 
 # Supported Operating Systems
