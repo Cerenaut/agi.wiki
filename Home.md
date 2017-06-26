@@ -2,7 +2,7 @@
 
 Project AGI is a research programme for Artificial General Intelligence.
 
-See our blog, [http://blog.agi.io](http://blog.agi.io).
+See our blog, [http://blog.agi.io](http://blog.agi.io) and our [http://blog.agi.io](website).
 
 # Experimental Framework
 
