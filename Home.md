@@ -2,7 +2,7 @@
 
 Project AGI is a research programme for Artificial General Intelligence. We are investigating methods in the machine learning, neuroscience and artificial intelligence literature that we believe will help us understand how general intelligence works.
 
-Our approach to AGI, our research interests and other high level info is documented more thoroughly on our blog, [http://blog.agi.io](http://blog.agi.io) and our [website](http://agi.io).
+Our approach to AGI, our research interests and other high level info is documented more thoroughly on our [blog](http://blog.agi.io) and our [website](http://agi.io).
 
 This document will focus on the code we share.
 
@@ -56,6 +56,6 @@ This framework allows experiments to be run on our dedicated machines, Amazon cl
 
 * The experimental framework layer in Java implements a persistence interface to ensure that algorithms are stateless between incremental updates, excluding data stored in web-accessible managed structures (the Data class in Java). This is to ensure reproducibility and allows us to scale to multiple computer nodes without changing algorithm code.
 
-* By default we use JDBC and in-memory persistence. Performance pays a high penalty for this choice.
+* By default we use JDBC and in-memory persistence (faster - serialization is a bottleneck). 
 
 * We try to minimize dependencies to make it easier for others to set up the development environment
