@@ -1,18 +1,28 @@
 # What is Project AGI?
 
-Project AGI is a research programme for Artificial General Intelligence.
+Project AGI is a research programme for Artificial General Intelligence. We are investigating methods in the machine learning, neuroscience and artificial intelligence literature that we believe will help us understand how general intelligence works.
 
-See our blog, [http://blog.agi.io](http://blog.agi.io) and our [http://blog.agi.io](website).
+See our blog, [http://blog.agi.io](http://blog.agi.io) and our [website](http://agi.io).
 
-# Experimental Framework
+# Source Code
 
-We are developing a software framework for convenient analysis of AGI programs and problems.
+## Code Quality
 
-We call it the "[[Experimental Framework]]"
+We have written a lot of research-quality software, which we are happy to share. Note that our current objective is research, not product: This is not software you can plug and play. There are no guarantees that it will work. By definition, since we are still working on it, it does not work yet.
 
+We often reproduce algorithms and results from academic papers. Implementations of these algorithms are included in our code. In general, we do not use third-party libraries (such as TensorFlow or Caffe) for these algorithms. This is simply because we want to fully test our understanding and the completeness of publications. Don't expect our implementations to be faster or more robust than bulletproof libraries of production quality code!
 
-# Algorithms
+Thanks to all the academics who have helped us reproduce their algorithms in our code. Your help is very much appreciated, and this helps to ensure that academic research is reproducible.
 
-We have developed several algorithms, but our latest thinking can be found on the blog, [ http://blog.agi.io](http://blog.agi.io). 
+## Software Architecture
 
-Documentation about software implementations can be found on the "[[Algorithms]]" page.
+Our software has an algorithmic component, which is currently mostly Java. We also have a framework layer, in Python, which we use to automate and systematize experiments. 
+
+The sofware is written to facilitate research, with emphasis on:
+
+* Reproducibility of results, by capturing all parameters and inputs
+
+* 
+
+The idea is that the Python framework is compatible with other machine learning libraries, and the Java stuff is an internal component. 
+
