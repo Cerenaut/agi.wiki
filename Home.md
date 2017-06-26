@@ -2,11 +2,13 @@
 
 Project AGI is a research programme for Artificial General Intelligence. We are investigating methods in the machine learning, neuroscience and artificial intelligence literature that we believe will help us understand how general intelligence works.
 
-See our blog, [http://blog.agi.io](http://blog.agi.io) and our [website](http://agi.io).
+Our approach to AGI, our research interests and other high level info is documented more thoroughly on our blog, [http://blog.agi.io](http://blog.agi.io) and our [website](http://agi.io).
+
+This document will focus on the code we share.
 
 # Source Code
 
-We have written a lot of research-quality software, which we are happy to share. Note that our current objective is research, not product: This is not software you can plug and play. There are no guarantees that it will work. By definition, since we are still working on it, it does not work yet.
+We have written a lot of research-grade software. Note that our current objective is research, not product: This is not software you can plug and play. There are no guarantees that it will work. By definition, since we are still working on it, it does not work yet.
 
 We often reproduce algorithms and results from academic papers. Implementations of these algorithms are included in our code. In general, we do not use third-party libraries (such as TensorFlow or Caffe) for these algorithms. This is simply because we want to fully test our understanding and the completeness of publications. Don't expect our implementations to be faster or more robust than bulletproof libraries of production quality code!
 
@@ -32,9 +34,28 @@ The Java code (package io.agi) is divided into 2 sub-packages:
 
 * core: This package contains algorithm implementations
 
-* framework: This package contains code to execute algorithms in a systematic and reproducible way as a distributed graph of processing nodes
+* framework: This package contains code to execute algorithms in a systematic and reproducible way as a distributed graph of compute nodes. These nodes have a restful API.
 
 ## HTML interface (/code/www)
 
 We also provide a basic HTML user interface to facilitate exploring and understanding the Java code, particular via the experimental framework classes.
 
+## Python stuff
+
+The python framework layer is managed in a separate [repository](https://github.com/ProjectAGI/run-framework).
+
+This framework allows experiments to be run on our dedicated machines, Amazon cloud computing or local computers. 
+
+# Details 
+
+* The algorithm implementations are separated from the framework because the latter imposes a performance overhead. We can avoid that problem by running the algorithms without the framework at any time.
+
+* We use log4j for logging
+
+* We use Maven for package dependencies
+
+* The experimental framework layer in Java implements a persistence interface to ensure that algorithms are stateless between incremental updates, excluding data stored in web-accessible managed structures (the Data class in Java). This is to ensure reproducibility and allows us to scale to multiple computer nodes without changing algorithm code.
+
+* By default we use JDBC and in-memory persistence. Performance pays a high penalty for this choice.
+
+* We try to minimize dependencies to make it easier for others to set up the development environment
