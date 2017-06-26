@@ -34,7 +34,7 @@ The Java code (package io.agi) is divided into 2 sub-packages:
 
 * core: This package contains algorithm implementations
 
-* [experimental-framework]: This package contains code to execute algorithms in a systematic and reproducible way as a distributed graph of compute nodes. These nodes have a restful API.
+* framework: We call this the [[Experimental Framework|Experimental-Framework]] This package contains code to execute algorithms in a systematic and reproducible way as a distributed graph of compute nodes. These nodes have a restful API.
 
 ## HTML interface (/code/www)
 
