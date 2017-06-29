@@ -16,9 +16,9 @@ Thanks to all the academics who have helped us reproduce their algorithms in our
 
 ## Software Architecture
 
-Our software has an algorithmic component, which is currently mostly Java. We also have a framework layer, in Python, which we use to automate and systematize experiments. 
+Our software has an algorithmic component, which is currently mostly Java. We also have a tool written which we use to automate and systematise experiments. 
 
-The sofware is written to facilitate research, with emphasis on:
+The software is written to facilitate research, with emphasis on:
 
 * Reproducibility of results, by capturing all parameters and inputs
 
@@ -26,7 +26,7 @@ The sofware is written to facilitate research, with emphasis on:
 
 * Fast development of new algorithm variants, and fast understanding of their limitations
 
-The idea is that the Python framework is compatible with other machine learning libraries, and the Java stuff is an internal component. In total we can easily compare existing results with our own methods. 
+The idea is that the framework is compatible with other machine learning libraries, and our core algorithms are an internal component. In total we can easily compare existing results with our own methods. 
 
 ## Java stuff (/code/core)
 
@@ -36,15 +36,20 @@ The Java code (package io.agi) is divided into 2 sub-packages:
 
 * framework: We call this the [[Experimental Framework|Experimental-Framework]] This package contains code to execute algorithms in a systematic and reproducible way as a distributed graph of compute nodes. These nodes have a restful API.
 
-## HTML interface (/code/www)
+## Graphical User Interface (/code/www)
 
-We also provide a basic HTML user interface to facilitate exploring and understanding the Java code, particular via the experimental framework classes.
+We also provide a basic HTML/js user interface to facilitate exploring and understanding the Java code, particular via the experimental framework classes.
 
 ## Python stuff
 
-The python framework layer is managed in a separate [repository](https://github.com/ProjectAGI/run-framework).
+The Python tool is managed in a separate repository [run-framework](https://github.com/ProjectAGI/run-framework).
 
-This framework allows experiments to be run on our dedicated machines, Amazon cloud computing or local computers. 
+It makes it easy to run experiments, locally or remotely on physical or AWS infrastructure, conduct parameter sweeps, export and upload the results and more.
+
+## Experiments
+
+There is also a set of experiment folders with all the necessary files to run them at [experiment-definitions](https://github.com/ProjectAGI/experiment-definitions).
+
 
 # Details 
 
