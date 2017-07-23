@@ -10,11 +10,15 @@ Data must be persisted in the Persistence Layer (in-memory, JSON files or JDBC (
 
 Since the state of the system is serializable, we can retrospectively develop tools to debug the state of the system.
 
+The system architecture is shown below.
+
+![](https://github.com/ProjectAGI/agi/blob/master/doc/diagrams/AGIEF%20v3.0%20-%20System%20Architecture%20-%20conceptual.png)
+
 # Concepts
 
-* The framework supports a distributed graph of compute nodes
+* The framework supports a distributed graph of Compute Nodes
 
-* Each compute node has any number of Entity nodes (Entity class), which can own Data (Data class)
+* Each Compute Node has any number of Entity nodes (Entity class), which can own Data (Data class)
 
 * Entities have zero or one parents and zero or more child entities. An update to an Entity causes its children to be updated also.
 
