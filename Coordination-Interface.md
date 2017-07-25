@@ -26,3 +26,11 @@ The HTTP interface for coordination consists of a single endpoint 'update' follo
 2. entity : Must be the name of an Entity in the Framework on any Node.
 
 3. origin : Ignore for external calls, but will include the Node name if the request was generated internally.
+
+## Example
+The HTTP request below (regardless of HTTP verb) will cause an update of the entity named 'Experiment' and all its children, and childrens' children etc.
+
+```
+GET http://localhost:port/update?event=update&entity=experiment
+```
+
