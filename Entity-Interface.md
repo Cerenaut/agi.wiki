@@ -13,6 +13,10 @@ To create an EntityConfig, derive a class from io.agi.framework.EntityConfig.
 
 When a Node is created, it requires an EntityFactory so that Entity objects can be instantiated. You will need to create a custom EntityFactory to instantiate your entities.
 
+# Data naming
+
+Data objects have unique names formed as ENTITY_NAME-SUFFIX. The suffixes are up to you, just make sure they're unique. Within an Entity you can access your Data using only the suffixes. From elsewhere, the full names including entity name are required.
+
 # Abstract methods
 
 ```
