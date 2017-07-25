@@ -18,7 +18,7 @@ The system architecture is shown below.
 
 The framework is a distributed system comprising several Processes. Inter-process communication is via HTTP.
 
-* At least one [Coordinator](Coordination_Interface) process (default implementation: Java)
+* At least one [Coordinator](Coordination-Interface) process (default implementation: Java)
 * Zero or more compute Nodes that manipulate data
 * Zero or more Client interfaces to observe and control the system (typically, a web browser)
 
