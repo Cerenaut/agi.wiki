@@ -24,7 +24,7 @@ The framework is a distributed system comprising several Processes. Inter-proces
 
 The Client process interacts with the Coordinator process to trigger processing by Nodes. All state is stored in the persistence layer between updates. 
 
-## Nodes
+## [Nodes](Nodes)
 
 * The framework supports a distributed graph of Compute Nodes
 
