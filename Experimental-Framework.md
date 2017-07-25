@@ -24,15 +24,17 @@ The framework is a distributed system comprising several Processes. Inter-proces
 
 The Client process interacts with the Coordinator process to trigger processing by Nodes. All state is stored in the persistence layer between updates. 
 
-## Node Graph
+## Nodes
 
 * The framework supports a distributed graph of Compute Nodes
 
-* The entire framework code can be executed on a single local computer in an IDE debugger, or on a network of remote cloud instances.
+* The entire framework code can be executed on a single Node in a single local computer in an IDE debugger, or on a network of Nodes in remote cloud instances.
 
-* We currently use Java for compute nodes, but this isn't essential
+* We currently use Java for compute nodes, but this isn't essential; Nodes can be implemented in a mix of languages.
 
 * Each Compute Node has any number of Entity nodes (Entity class), which can own Data (Data class). A Data is an N-dimensional matrix (aka Buffer, or Tensor, in some circles) of real values.
+
+* Each Node is responsible for Persistence of its local Entities.
 
 ## [Entities](Entity-Interface)
 
