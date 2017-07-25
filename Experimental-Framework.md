@@ -14,7 +14,7 @@ The system architecture is shown below.
 
 ![](https://github.com/ProjectAGI/agi/blob/master/doc/diagrams/AGIEF%20v3.0%20-%20System%20Architecture%20-%20conceptual.png)
 
-# Core components
+# Concept
 
 The framework is a distributed system comprising several Processes. Inter-process communication is via HTTP.
 
@@ -24,7 +24,7 @@ The framework is a distributed system comprising several Processes. Inter-proces
 
 The Client process interacts with the Coordinator process to trigger processing by Nodes. All state is stored in the persistence layer between updates. 
 
-# Concepts
+## Framework
 
 * The framework supports a distributed graph of Compute Nodes
 
@@ -34,7 +34,7 @@ The Client process interacts with the Coordinator process to trigger processing 
 
 * Each Compute Node has any number of Entity nodes (Entity class), which can own Data (Data class). A Data is an N-dimensional matrix (aka Buffer, or Tensor, in some circles) of real values.
 
-# [Entities](Entity-Interface)
+## [Entities](Entity-Interface)
 
 * Entities are the conceptual building blocks of the framework. All computation is done within a single Entity. 
 
