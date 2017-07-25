@@ -34,7 +34,7 @@ The Client process interacts with the Coordinator process to trigger processing 
 
 * Each Compute Node has any number of Entity nodes (Entity class), which can own Data (Data class). A Data is an N-dimensional matrix (aka Buffer, or Tensor, in some circles) of real values.
 
-# Entities
+# [Entities](Entity-Interface)
 
 * Entities are the conceptual building blocks of the framework. All computation is done within a single Entity. 
 
@@ -48,7 +48,7 @@ The Client process interacts with the Coordinator process to trigger processing 
 
 * Algorithms are updated iteratively via the update() call. Between iterations, all data is persisted, therefore components are otherwise stateless and reproducable, repeatable, visualisable. Apart from Data interfaces, the only function you can perform on nodes is update().
 
-## Coordination
+## [Coordination](Coordination-Interface)
 
 * When an Entity is updated, it triggers an update of all its children. 
 
