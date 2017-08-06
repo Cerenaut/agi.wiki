@@ -1,5 +1,5 @@
 # Coordination Interface
-The coordination interface has only 1 action, "doUpdate( entityName )" and one event, "onUpdate( entityName )".
+The coordination interface has only 1 action, `doUpdate( entityName )` and one event, `onUpdate( entityName )`.
 
 The doUpdate action is used by client processes to trigger updates.
 
