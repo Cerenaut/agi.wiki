@@ -40,7 +40,7 @@ The Client process interacts with the Coordinator process to trigger processing 
 
 * Entities are the conceptual building blocks of the framework. All computation is done within a single Entity. 
 
-* Similar to a Lambda, Entities have a single update() method. This method is intended to update the state of the entity. 
+* Similar to a Lambda, Entities have a single `update()` method. This method is intended to update the state of the entity. 
 
 * Entities have zero or one parents and zero or more child entities. An update to an Entity causes its children to be updated also.
 
@@ -48,7 +48,7 @@ The Client process interacts with the Coordinator process to trigger processing 
 
 * This framework allows parallel and consecutive dependencies between Entities to be described (siblings are parallel, children are sequential).
 
-* Algorithms are updated iteratively via the update() call. Between iterations, all data is persisted, therefore components are otherwise stateless and reproducable, repeatable, visualisable. Apart from Data interfaces, the only function you can perform on nodes is update().
+* Algorithms are updated iteratively via the `update()` call. Between iterations, all data is persisted, therefore components are otherwise stateless and reproducible, repeatable, visualisable. Apart from Data interfaces, the only function you can perform on nodes is `update()`.
 
 ## [Coordination](Coordination-Interface)
 
