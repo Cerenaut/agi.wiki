@@ -1,7 +1,7 @@
 # Coordination Interface
 The coordination interface has only 1 action, `doUpdate( entityName )` and one event, `onUpdate( entityName )`.
 
-The doUpdate action is used by client processes to trigger updates.
+The `doUpdate()` action is used by client processes to trigger updates.
 
 The onUpdated event is used internally to allow Nodes to detect when their children have finished updating.
 
