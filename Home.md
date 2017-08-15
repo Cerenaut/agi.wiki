@@ -2,7 +2,7 @@
 
 Project AGI is a research programme for Artificial General Intelligence. We are investigating methods in the machine learning, neuroscience and artificial intelligence literature that we believe will help us understand how general intelligence works.
 
-Our approach to AGI, our research interests and other high level info is documented more thoroughly on our [blog](http://blog.agi.io) and our [website](http://agi.io).
+Our approach to AGI, our research interests and other high level info is documented more thoroughly on our [website](http://agi.io).
 
 This document will focus on the code we share.
 
