@@ -26,7 +26,7 @@ Javadoc style is used. Every class should have at least a few lines of documenta
 
 **Composition over inheritance:** results in cleaner code, less coupling, easier to maintain.
 
-**Class Construction:** setup(): Separate instantiation from initialization. There are limits to setup in constructors in Java, e.g. not safe to call member functions. So, adopt the policy of a no-arg constructor (where possible, if dependencies aren’t object lifetime) and a separate setup() method with all the parameters. See : http://stackoverflow.com/questions/5230565/can-i-call-methods-in-constructor-in-java
+**Class Construction:** setup(): Separate instantiation from initialization. There are limits to setup in constructors in Java, e.g. not safe to call member functions. So, adopt the policy of a no-arg constructor (where possible, if dependencies aren’t object lifetime) and a separate setup() method with all the parameters. See: http://stackoverflow.com/questions/5230565/can-i-call-methods-in-constructor-in-java
 
 Instance variables are usually public. If they need to be accessed often, and would have a simple accessors, then they are left public and accessed directly. If there are internal dependencies that mean changing or nullifying an instance member would break the object or make it unstable, then make it protected and 
 
@@ -55,7 +55,7 @@ ConcreteFactory implements AbcFactory, DefFactory {
 }
 ```
 
-**Singletons:** Singleton methods to get a reference to the singleton instance are named “[SingletonName]Instance”
+**Singletons:** Singleton methods to get a reference to the singleton instance are named `[SingletonName]Instance`
 
 ### Coding Style Guide
 - Always use braces for “if”, even if it is a one line block
