@@ -1,6 +1,6 @@
 ## Code Principles
 
-### Avoid losing ideas in the code
+- ### Avoid losing ideas in the code
 You can leave contextual information in the code with a TODO, to inform future readers. For new feature or bugs / limitations i.e. something that should be addressed, make sure that it is noted in the issue tracker (on Github). You can use BUG for a bug, but again this should be listed in Github issue tracker. 
 
 TODOs and BUGs shouldn’t be liberally used throughout code instead of actually addressing issues.
@@ -72,7 +72,8 @@ ConcreteFactory implements AbcFactory, DefFactory {
         }
         ```
     - Adhere to variable naming conventions (below)
-    - Example code for style:
+
+#### Example code for style
 ```
 public class ThisIsASampleClass extends C1 implements I1, I2, I3, I4, I5 {
 
