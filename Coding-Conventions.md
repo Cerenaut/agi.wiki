@@ -17,7 +17,8 @@ E.g. no complicated one line compound statements.
 Javadoc style is used. Every class should have at least a few lines of documentation describing its purpose and how it should be used. The same goes for method names that do anything non-trivial.
 
 ### General
-**Naming:** If you can’t think of a meaningful name, it suggests the design is wrong. If you have to use a meaningless word like ‘Manager’, it means you don’t yet know what the class is doing or what it means, and need to re-design or rethink. Do not allow meaning-drift: Tight names ensure that concept A doesn’t become concept B, or some sort of A/B hybrid. See: https://en.wikipedia.org/wiki/God_object “Do not create god classes/objects in your system. Be very suspicious of an abstraction whose name contains Driver, Manager, System, or Subsystem.”
+**Naming:** If you can’t think of a meaningful name, it suggests the design is wrong. If you have to use a meaningless word like ‘Manager’, it means you don’t yet know what the class is doing or what it means, and need to re-design or rethink. Do not allow meaning-drift: Tight names ensure that concept A doesn’t become concept B, or some sort of A/B hybrid. See: https://en.wikipedia.org/wiki/God_object
+> “Do not create god classes/objects in your system. Be very suspicious of an abstraction whose name contains Driver, Manager, System, or Subsystem.”
 
 **Methods**: Method names should be descriptive (like variable names). Methods are easiest to write and maintain if they are short and single purpose. If they extend beyond one screen, think about how you can break them up into shorter units.
 
@@ -140,9 +141,11 @@ super.getFoo().foo().getBar().bar();
 - Do not use any abbreviations, except approved abbreviations (see table). It takes longer to look up the name of a variable in the code than to auto-complete typing it.
 - Do not use incorrect pluralization.
 - Give clear and descriptive names for variables and functions.
-    - Don’t use very short, non standard abbreviations. They are hard for others to understand, and don’t give you information about the meaning of the variable. For example: `VeryComplicatedClassifier _vcc;`
+    - Don’t use very short, non standard abbreviations. They are hard for others to understand, and don’t give you information about the meaning of the variable. For example:
+        - `VeryComplicatedClassifier _vcc;`
         - Note that something like `i` in a loop is standard, and well understood, so that is fine.
-    - Unless it is a descriptive name for that context, don’t use a name for a variable that is the name of the Type (or an abbreviation of the Type). It doesn’t add any information, and doesn’t describe anything about the variable. For example: `AbstractPair ap;`
+    - Unless it is a descriptive name for that context, don’t use a name for a variable that is the name of the Type (or an abbreviation of the Type). It doesn’t add any information, and doesn’t describe anything about the variable. For example: 
+        - `AbstractPair ap;`
 - Class names start with capital letter
 - Do not use Inner classes because normal classes are easier to find, especially without an IDE.
 - Use camelCase for variable and function names
