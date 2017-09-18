@@ -64,10 +64,12 @@ ConcreteFactory implements AbcFactory, DefFactory {
     - Replace tabs with spaces. 4 spaces in Java, 2 in Javascript.
     - One space on the inside of brackets (regular and angle), so that there is emphasis on the contents.
     - Compound conditionals should be set out one condition per line, as below. This allows immediate visibility of the different components, and the boolean operators between them.
+        ```
         if (   ( _numIterations == -1 )
                ||  ( _iterCount < _numIterations ) ) {
             step();
         }
+        ```
     - Adhere to variable naming conventions (below)
     - Example code for style:
         ```
@@ -133,3 +135,41 @@ ConcreteFactory implements AbcFactory, DefFactory {
             }
         }
         ```
+
+## Variable Naming Conventions
+- Do not use any abbreviations, except approved abbreviations (see table). It takes longer to look up the name of a variable in the code than to auto-complete typing it.
+- Do not use incorrect pluralization.
+- Give clear and descriptive names for variables and functions.
+    - Don’t use very short, non standard abbreviations. They are hard for others to understand, and don’t give you information about the meaning of the variable. For example: `VeryComplicatedClassifier _vcc;`
+        - Note that something like `i` in a loop is standard, and well understood, so that is fine.
+    - Unless it is a descriptive name for that context, don’t use a name for a variable that is the name of the Type (or an abbreviation of the Type). It doesn’t add any information, and doesn’t describe anything about the variable. For example: `AbstractPair ap;`
+- Class names start with capital letter
+- Do not use Inner classes because normal classes are easier to find, especially without an IDE.
+- Use camelCase for variable and function names
+- All variables start with lowercase letter unless otherwise specified
+- Instance member variables prefixed with “_”
+- Static member variables have uppercase first letter.
+- Constant variables ALL_CAPS_WITH_UNDERSCORES (e.g. public static final fields)
+
+### Approved Abbreviations
+List them here… otherwise you can’t use them!
+
+| Abbreviation  | Expansion                                        |
+| ------------- |--------------------------------------------------|
+| NN            | Neural Network                                   |
+| FF            | Feed Forward                                     |
+| FB            | Feed Back                                        |
+| U             | Unit (i.e. a value between zero and 1 inclusive) |
+
+### Keywords
+
+| Word (to use) | Synonyms (in place of these) | Description |
+| ------------- |------------------------------|-------------|
+| Seek | Jump To Move | Move the pointer in some stream to this position |
+| Get/Set | | Retrieving some property or constant time calculation |
+| Fetch/Persist | Store | Retrieve from/Store in long term storage |
+| Find | Calc | Some computation or search required (rule of thumb linear or higher) |
+| Read / Write  | 0 | File access |
+| Name | See section on object naming. |
+| Key |
+| Suffix |
