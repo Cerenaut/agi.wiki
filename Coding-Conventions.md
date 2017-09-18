@@ -72,69 +72,69 @@ ConcreteFactory implements AbcFactory, DefFactory {
         ```
     - Adhere to variable naming conventions (below)
     - Example code for style:
-        ```
-        public class ThisIsASampleClass extends C1 implements I1, I2, I3, I4, I5 {
+```
+public class ThisIsASampleClass extends C1 implements I1, I2, I3, I4, I5 {
 
-            public int _f1 = 1;
-            private String _field2 = "";
+    public int _f1 = 1;
+    private String _field2 = "";
 
-            public void foo1( int i1, int i2, int i3, int i4, int i5, int i6, int i7 ) {
-            }
+    public void foo1( int i1, int i2, int i3, int i4, int i5, int i6, int i7 ) {
+    }
 
-            public static void longerMethod() throws Exception1, Exception2, Exception3 {
-                Int i = 0;
-                int[] a = new int[]{1, 2, 0x0052, 0x0053, 0x0054};
-                int var1 = 1;
-                foo1( 0x0051, 0x0052, 0x0053, 0x0054, 0x0055, 0x0056, 0x0057 );
-                int x = ( 3 + 4 + 5 + 6 ) * ( 7 + 8 + 9 + 10 ) * ( 11 + 12 + 13 + 14 + 0xFFFFFFFF );
-                assert i + j + k + l + n + m <= 2 : "assert description";
+    public static void longerMethod() throws Exception1, Exception2, Exception3 {
+        Int i = 0;
+        int[] a = new int[]{1, 2, 0x0052, 0x0053, 0x0054};
+        int var1 = 1;
+        foo1( 0x0051, 0x0052, 0x0053, 0x0054, 0x0055, 0x0056, 0x0057 );
+        int x = ( 3 + 4 + 5 + 6 ) * ( 7 + 8 + 9 + 10 ) * ( 11 + 12 + 13 + 14 + 0xFFFFFFFF );
+        assert i + j + k + l + n + m <= 2 : "assert description";
        
-                super.getFoo().foo().getBar().bar();
+super.getFoo().foo().getBar().bar();
 
-                if( 2 < 3 ) { 
-                     Return;
-                }
-                else if( 2 > 3 ) {
-                    Return;
-                }
-                else {
-                    Return;
-                }
-
-                for( int i = 0; i < 0xFFFFFF; i += 2 ) {
-                    System.out.println(i);
-                }
-
-                while( x < 50000 ) {
-                     X++;
-                }
-
-                try( MyResource r1 = getResource(); MyResource r2 = null ) {
-                    doSomething();
-                } 
-                catch( Exception e ) {
-                    processException(e);
-                } 
-                finally {
-                    processFinally();
-                }
-            }
-
-            public static void test()
-                    throws Exception {
-                foo.foo().bar("arg1",
-                    "arg2");
-                new Object() {
-                };
-            }
-
-            class TestInnerClass {
-            }
-
-            interface TestInnerInterface {
-            }
+        if( 2 < 3 ) { 
+             Return;
         }
-        ```
+        else if( 2 > 3 ) {
+            Return;
+        }
+        else {
+            Return;
+        }
+
+        for( int i = 0; i < 0xFFFFFF; i += 2 ) {
+            System.out.println(i);
+        }
+
+        while( x < 50000 ) {
+             X++;
+        }
+
+        try( MyResource r1 = getResource(); MyResource r2 = null ) {
+            doSomething();
+        } 
+        catch( Exception e ) {
+            processException(e);
+        } 
+        finally {
+            processFinally();
+        }
+    }
+
+    public static void test()
+            throws Exception {
+        foo.foo().bar("arg1",
+                "arg2");
+        new Object() {
+        };
+    }
+
+    class TestInnerClass {
+    }
+
+    interface TestInnerInterface {
+    }
+}
+```
 
 ## Variable Naming Conventions
 - Do not use any abbreviations, except approved abbreviations (see table). It takes longer to look up the name of a variable in the code than to auto-complete typing it.
